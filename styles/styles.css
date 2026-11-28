@@ -1,21 +1,18 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
+a {
+    color: rgb(3, 3, 109);
+}
 
 header, 
 .grid, 
 footer{
-    max-width: 1200px;
+    max-width: 840px;
     margin: 0 auto;
-}
-
-footer{
-    background-color: #3e3e3e;
-    color: #fff;
-    margin: 2rem auto;
-    margin-top: 2rem;
-    border-top: 1px solid #000;
-    text-align: center;
-    padding:2rem 1rem;
-
 }
 
 nav {
@@ -35,60 +32,88 @@ nav a {
     color: #fff; /* shorthand for white and #ffffff; */
 }
 
+.grid{
+    display: grid;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
 main{
-    max-width: 840px;
     grid-column: 2/3;
     margin: 1rem;
 }
 
 h1 {
     border-bottom: 1px solid #222;
+    margin-bottom: 1rem;
 }
 
 aside{
-    max-width: 30rem;
-    margin: 10px 0;
+    width: 20rem;
+    position: relative;
+    grid-column: 1/2;
+    grid-row: 1/2;
     border: 1px solid rgb(0 0 0 / 0.2); /* 1️⃣ */
     padding: 1rem;
     background-color: #eee;
     color: #333;
-    text-align: center;
-    position: relative;
-    grid-column: 1/2;
-    grid-row: 1/2;
-    aside img{
-        width: 200px;
-        height: auto;
-    }
+    text-align: center; 
 }
 
-img {
-    width: 150px;
+aside img {
+    width: 100%;
     height: auto;
-    border: 1px solid black;
-    padding: 2px;
-    box-shadow: 0 0 30px gray;
+    display: block;
 }
-p {
-    padding: 0;
+
+aside h2 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 3rem;
 }
 
 main img{
-    width: 150px;
+    width: 19rem;
     height: auto;
     border: 1px solid black;
     padding: 2px;
     box-shadow: 0 0 30px gray;
+    float: right;
+    margin: 0 0 1rem 1rem;
+}
+
+p {
+    padding: 1rem;
+}
+
+footer{
+    background-color: #3e3e3e;
+    color: #fff;
+    margin-top: 2rem;
+    border-top: 1px solid #000;
+    text-align: center;
+    padding: 2rem 1rem;
+
 }
 
 ul {list-style: none;
-    padding: 0;
+    padding: 1rem;
 }
 
-.grid{
-    display: grid;
-    align-items: center;
+.box {
+    border: 1px solid #b71234;
+    padding: 1rem;
+    background-color: #cccaca;
+    color: #1a044e;
 }
+
+
+
+
+
 
 
 
